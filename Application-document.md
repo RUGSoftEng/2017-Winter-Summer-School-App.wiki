@@ -1,1 +1,1 @@
-# Application document
+# Winter Summer school application document
