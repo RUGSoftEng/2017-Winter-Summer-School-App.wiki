@@ -76,3 +76,10 @@ Delete comment
 ```bash
 PUT http://localhost:8080/forum/comment/item?threadID=<id of the thread>&arrayPos=<position of the comment in array>
 ```
+
+#### Login codes
+Retrieve login codes
+```bash
+GET http://localhost:8080/loginCode[?count=<number of codes>]
+```
+By default, count is set to 200.
