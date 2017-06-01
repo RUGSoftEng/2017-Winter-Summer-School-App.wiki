@@ -83,3 +83,9 @@ Retrieve login codes
 GET http://localhost:8080/loginCode[?count=<number of codes>]
 ```
 By default, count is set to 200.
+
+#### Tokens
+Add a token
+```bash
+POST http://localhost:8080/token?id=<token>
+```
