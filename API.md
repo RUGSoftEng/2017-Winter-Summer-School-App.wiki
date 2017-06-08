@@ -56,7 +56,7 @@ POST http://localhost:8080/forum/thread/item
 ```
 
 Create new comment
-In the body of the post request there must be the fields: threadID,author,posterID,text
+In the body of the post request there must be the fields: threadID,commentID,author,posterID,text
 ```bash
 POST http://localhost:8080/forum/comment/item
 ```
@@ -66,15 +66,15 @@ PUT http://localhost:8080/forum/thread/item?threadID=<id of the thread>&title=<n
 ```
 Edit comment
 ```bash
-PUT http://localhost:8080/forum/comment/item?threadID=<id of the thread>&arrayPos=<position of the comment in arr>&text=<edited text>
+PUT http://localhost:8080/forum/comment/item?threadID=<id of the thread>&commentID=<commentID>&text=<edited text>
 ```
 Delete thread
 ```bash
-PUT http://localhost:8080/forum/thread/item?threadID=<id of the thread>
+DELETE http://localhost:8080/forum/thread/item?threadID=<id of the thread>
 ```
 Delete comment
 ```bash
-PUT http://localhost:8080/forum/comment/item?threadID=<id of the thread>&arrayPos=<position of the comment in array>
+DELETE http://localhost:8080/forum/comment/item?threadID=<id of the thread>&commentID=<comment id>
 ```
 
 #### Login codes
