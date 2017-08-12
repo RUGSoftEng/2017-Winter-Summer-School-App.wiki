@@ -89,3 +89,10 @@ Add a token
 ```bash
 POST http://localhost:8080/token?id=<token>
 ```
+
+#### Schools
+Retrieve the starting and ending dates of a school
+```bash
+GET http://localhost:8080/school?id=<schoolid>
+```
+Schoolids can be found on the webinterface under options>manage schools>view. This get request return a JSON file of the entire document. You can access the properties "startDate" and "endDate" for the starting and ending dates of the corresponding school.
