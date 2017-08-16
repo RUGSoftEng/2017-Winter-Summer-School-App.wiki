@@ -39,6 +39,9 @@ Retrieve the events in a week. Passing a 0 for week represents the current week,
 ```bash
 GET http://localhost:8800//calendar/event?week=<integer>
 ```
+
+**Note:** The schedule returns events sorted by the days of the week specified. These weekdays are all given the format: `yyyy-MM-dd'T'HH:mm:ss.SSSZ` where the time is: `23:59:59 +0000`. Therefore, always interpret these dates with zero seconds from GMT (GMT+0) to avoid accidentally changing the day due to your time zone.
+
 The following request requires the user to be logged in:
 Add an event
 ```bash
