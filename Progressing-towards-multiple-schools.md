@@ -14,6 +14,7 @@ To configure the entire server there will have to be some administrator. This ad
 * Add a coordinator. A coordinator will need log-in credentials, and the admin will need to select one of the added schools to associate this coordinator with.
 * Add log-in codes. The admin should enter an 8 character long code and select one of the added schools to associate this key with.
 * (Maybe) Add new administrators. This functionality is already built-in. The administrator will be able to add new users with the same rights as they have.
+
 Open questions:
 1. Should there be something such as global general information, or global announcements? These would work as follows: only an administrator is able to add or remove them, but they would be visible for every specific school.
 
