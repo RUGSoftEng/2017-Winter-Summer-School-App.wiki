@@ -6,6 +6,7 @@ In the near future, our application should be capable of supporting multiple sch
 Every school should have a coordinator that is able to log in like in the current system. A coordinator should, however, be linked to a specific school. Once he is logged in, he will see the overview as in the current system. All the information contained on that page (announcements, schedule, etc) are, however, specific to the school that is associated with him. Similarly, the specific pages (lecturer-, announcement- and generalinfopage) will only contain information specific to that school. In the options section, the coordinator will only be able to see the 'Manage Forum' section.
 Open questions: 
 1. Should this coordinator be able to add, for example, lecturers for the course such that they can post announcements on their own? Should these lecturers also be able to add general information and more lecturers, or should they have separate rights? 
+
 *If you ask me, I would prefer not to have this option. This feature needlessly makes the system a lot more complex although it barely adds a lot of functionality.*
 
 #### Admin
