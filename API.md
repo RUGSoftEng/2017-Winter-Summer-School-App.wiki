@@ -83,9 +83,9 @@ DELETE http://localhost:8800/forum/comment/item?threadID=<id of the thread>&comm
 #### Login codes
 Retrieve login codes
 ```bash
-GET http://localhost:8800/loginCode[?count=<number of codes>]
+GET http://localhost:8800/loginCode?code=<someCode>
 ```
-By default, count is set to 200.
+This get request will either return the ID of the school it is associated with, or return an HTTP 400 status code if the login code is not valid.
 
 #### Tokens
 Add a token
