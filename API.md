@@ -1,38 +1,38 @@
 #### Announcements
 Retrieve a list of the latest announcements (by default 200)
 ```bash
-GET http://localhost:8800/announcement/item[?count=<numberOfAnnouncements>]
+GET http://localhost:8800/API/announcement[?count=<numberOfAnnouncements>]
 ```
 The following requests require the user to be logged in:
 Delete an announcement
 ```bash
-DELETE http://localhost:8800/announcement/item?id=<announcementId>
+DELETE http://localhost:8800/API/announcement?id=<announcementId>
 ```
 Edit an announcement
 ```bash
-PUT http://localhost:8800/announcement/item?id=<announcementId>&title=<newTitle>&description=<newDescription>
+PUT http://localhost:8800/API/announcement?id=<announcementId>&title=<newTitle>&description=<newDescription>
 ```
 Add an announcement
 ```bash
-POST http://localhost:8800/announcement/item?title=<title>&description=<description>
+POST http://localhost:8800/API/announcement?title=<title>&description=<description>
 ```
 #### General information
 Retrieve a list of the latest general information (by default 200)
 ```bash
-GET http://localhost:8800/generalinfo/item[?count=<numberOfPost>]
+GET http://localhost:8800/API/generalinfo?[?count=<numberOfPost>]
 ```
 The following requests require the user to be logged in:
 Delete general information
 ```bash
-DELETE http://localhost:8800/generalinfo/item?id=<announcementId>
+DELETE http://localhost:8800/API/generalinfo?id=<announcementId>
 ```
 Edit general information
 ```bash
-PUT http://localhost:8800/generalinfo/item?id=<announcementId>&title=<newTitle>&description=<newDescription>
+PUT http://localhost:8800/API/generalinfo?id=<announcementId>&title=<newTitle>&description=<newDescription>&category=<newCategory>
 ```
 Add general information
 ```bash
-POST http://localhost:8800/generalinfo/item?title=<title>&description=<description>
+POST http://localhost:8800/generalinfo/item?title=<title>&description=<description>&category=<category>
 ```
 #### Schedule
 Retrieve the events in a week. Passing a 0 for week represents the current week, whereas 1 would represent next week. Negative values are also possible to retrieve past events.
@@ -48,36 +48,35 @@ Add an event
 POST http://localhost:8800//calendar/event?title=<title>&ssid=<schoolName>&date=<date>&startHour=<startingHour>&startMinute=<startingMinute>&endHour=<endingHour>&endMinute=<endingMinute>
 ```
 #### Forum
-Retrieve a list of the latest threads in the forum (by default 200)
 ```bash
-GET http://localhost:8800/forum/item[?count=<numberOfPost>]
+GET http://localhost:8800/API/forum/thread[?count=<numberOfPost>]
+```
+```bash
+GET http://localhost:8800/API/forum/comment?id=<commentID>
 ```
 Create new thread
-In the body of the post request there must be the fields: title,description,author,posterID
 ```bash
-POST http://localhost:8800/forum/thread/item
+POST http://localhost:8800/API/forum/thread?title=<title>&description=<description>&author=<author>&posterID=<posterID>[&imgURL=<imgURL>]
 ```
-
 Create new comment
-In the body of the post request there must be the fields: threadID,commentID,author,posterID,text
 ```bash
-POST http://localhost:8800/forum/comment/item
+POST http://localhost:8800/API/forum/comment?text=<text>&author=<author>&posterID=<posterID>&parentThread=<parentThreadId>[&imgURL=<imgURL>]
 ```
 Edit thread
 ```bash
-PUT http://localhost:8800/forum/thread/item?threadID=<id of the thread>&title=<new title>&description=<new description>
+PUT http://localhost:8800/API/forum/thread?id=<threadID>&title=<title>&description=<description>
 ```
 Edit comment
 ```bash
-PUT http://localhost:8800/forum/comment/item?threadID=<id of the thread>&commentID=<commentID>&text=<edited text>
+PUT http://localhost:8800/API/forum/comment?id=<commentID>&text=<text>
 ```
 Delete thread
 ```bash
-DELETE http://localhost:8800/forum/thread/item?threadID=<id of the thread>
+DELETE http://localhost:8800/API/forum/thread?id=<threadID>
 ```
 Delete comment
 ```bash
-DELETE http://localhost:8800/forum/comment/item?threadID=<id of the thread>&commentID=<comment id>
+DELETE http://localhost:8800/API/forum/comment?id=<commentID>
 ```
 
 #### Login codes
