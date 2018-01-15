@@ -32,7 +32,7 @@ PUT http://localhost:8800/API/generalinfo?id=<announcementId>&title=<newTitle>&d
 ```
 Add general information
 ```bash
-POST http://localhost:8800/generalinfo/item?title=<title>&description=<description>&category=<category>
+POST http://localhost:8800/API/generalinfo/item?title=<title>&description=<description>&category=<category>
 ```
 #### Schedule
 Retrieve the events in a week. Passing a 0 for week represents the current week, whereas 1 would represent next week. Negative values are also possible to retrieve past events.
@@ -82,19 +82,19 @@ DELETE http://localhost:8800/API/forum/comment?id=<commentID>
 #### Login codes
 Retrieve login codes
 ```bash
-GET http://localhost:8800/loginCode?code=<someCode>
+GET http://localhost:8800/API/loginCode?code=<someCode>
 ```
 This get request will either return the ID of the school it is associated with, or return an HTTP 400 status code if the login code is not valid.
 
 #### Tokens
 Add a token
 ```bash
-POST http://localhost:8800/token?id=<token>
+POST http://localhost:8800/API/token?id=<token>
 ```
 
 #### Schools
 Retrieve the starting and ending dates of a school
 ```bash
-GET http://localhost:8800/school?id=<schoolid>
+GET http://localhost:8800/API/school?id=<schoolid>
 ```
 Schoolids can be found on the webinterface under options>manage schools>view. This get request return a JSON file of the entire document. You can access the properties "startDate" and "endDate" for the starting and ending dates of the corresponding school.
